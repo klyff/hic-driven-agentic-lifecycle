@@ -1,0 +1,20 @@
+{
+  "name": "order_discount_handoff",
+  "touches_implementation": true,
+  "implementation_target": "OrderValidationService.validateDiscount",
+  "initial_input": "{\"couponCode\":\"SAVE20\",\"amount\":100}",
+  "actors": [
+    {
+      "name": "Actor1_ParseAndNormalize",
+      "command": ["python3", "-c", "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({'code':d['couponCode'].lower(),'amount':d['amount']}))"],
+      "timeout_ms": 500,
+      "expect_json_keys": ["code", "amount"]
+    },
+    {
+      "name": "Actor2_ApplyCap",
+      "command": ["python3", "-c", "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({'finalAmount': d['amount'] - 20, 'code': d['code']}))"],
+      "timeout_ms": 500,
+      "expect_json_keys": ["finalAmount"]
+    }
+  ]
+}
