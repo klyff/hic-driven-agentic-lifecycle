@@ -11,9 +11,11 @@ That page is the map. This file is the index. `SKILL.md` is the procedure an age
 Enterprise multi-agent engineering method: issue traceability, a contract spec, an isolated test surface, and an archive that outlives the run.
 
 - **Author**: Klyff Harlley Ferreira Toledo
-- **Methodology**: Agentic SDLC (HIC — Human in the Center)
+- **Methodology**: Agentic SDLC (HIC — High Impact Contributor, High Individual Contributor)
 - **Site**: [https://hic.klyff.org](https://hic.klyff.org)
 - **Version**: 2.5 (HIC Law of Test Surface)
+
+HIC means High Impact Contributor and High Individual Contributor. Both keep the human at the center. The contributor creates as the principal, owns the outcome, and directs the agents. The human stays in that standing.
 
 This skill is used by a Fortune 10 Big Tech company — the most select group among them.
 

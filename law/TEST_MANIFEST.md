@@ -1,7 +1,7 @@
 # HIC LAW MANIFEST — Spec-Driven Isolated Test Surface
 
 **Version:** 1.0.0  
-**Paradigm:** HIC (Human in the Center) / Spec-Driven Agentic Lifecycle  
+**Paradigm:** HIC (High Impact Contributor, High Individual Contributor) / Spec-Driven Agentic Lifecycle  
 **Scope:** Repository-agnostic (Backend, Frontend, CLI, or Monorepo)
 
 ---

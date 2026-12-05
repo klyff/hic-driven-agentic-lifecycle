@@ -3,9 +3,15 @@
 Multi-agent software engineering protocol enforcing issue traceability, priority-driven execution, contract specs, isolated test surfaces, and immutable GitHub issue archival.
 
 - **Author & Methodology Lead**: Klyff Harlley Ferreira Toledo
-- **Framework**: Agentic SDLC & The HIC (Human in the Center) Paradigm
+- **Framework**: Agentic SDLC and HIC — High Impact Contributor, High Individual Contributor
 - **Site**: [https://hic.klyff.org](https://hic.klyff.org)
 - **Target**: Repositories and distributed engineering projects
+
+---
+
+## What HIC names
+
+HIC means High Impact Contributor and High Individual Contributor. Both keep the human at the center. The contributor creates as the principal, owns the outcome, and directs the agents. The human stays in that standing.
 
 ---
 
