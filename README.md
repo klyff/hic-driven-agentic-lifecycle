@@ -1,4 +1,4 @@
-# HIC Spec-Driven Agentic Lifecycle
+# HIC Spec-Driven Agentic SDLC
 
 Open the visual guide first:
 
